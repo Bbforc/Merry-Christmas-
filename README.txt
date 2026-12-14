@@ -1,0 +1,5 @@
+1. Extract this ZIP. Upload its contents to a private GitHub repository.
+2. In Render (https://dashboard.render.com), create a Blueprint from that repository, or a Python Web Service using the build and start commands in render.yaml.
+3. Set LOU_PASSWORD, ADMIN_PASSWORD (different strong passwords), and VAULT_PIN (your chosen four digits, matching the physical vault). Generate a long random SESSION_SECRET if setting up manually. Keep HTTPS enabled.
+4. Deploy, open the assigned HTTPS URL, test both logins, then send Lou the URL and her password only.
+The server automatically reveals VAULT_PIN at 04:00 UTC on December 25, 2026 (midnight USVI). No admin authorization needed. The environment PIN takes precedence over dashboard edits. Free hosting may sleep and its local SQLite data may reset on redeploy; the environment PIN survives, but gift status and ticket settings may reset. Use persistent storage for durable dashboard changes. Configure login rate limiting before public use. No physical vault connection is required; program the same PIN separately. Never share the source or admin password with Lou.
